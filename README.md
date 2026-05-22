@@ -110,7 +110,7 @@ We welcome contributions from the community! If you’d like to enhance **Darkwe
 
 ## License
 
-**DarkwebHoster** is licensed under the **GNU General Public License v3.0**. This license ensures that the software remains free for all to use, modify, and distribute, while also requiring contributions to remain open source. For the complete terms, see the [LICENSE](LICENSE) file included in this repository.
+**DarkwebHoster** is licensed under the **MIT License Copyright Owner: [Anon4You](https://github.com/Anon4You)**. This license ensures that the software remains free for all to use, modify, and distribute, while also requiring contributions to remain open source. For the complete terms, see the [LICENSE](LICENSE) file included in this repository.
 
 ---
 
