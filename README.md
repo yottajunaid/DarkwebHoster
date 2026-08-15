@@ -1,3 +1,5 @@
+
+
 ![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=DarkwebHoster%20&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Follow%20me%20on%20GitHub%20by%20@YOTTAJUNAID&descAlignY=51&descAlign=62)
 
 # DarkwebHoster 👻👻👻
@@ -60,9 +62,13 @@ After installation, you can start using **DarkwebHoster** by following these ste
    ```
 2. Now Open a new session in Termux, you can find it by sliding from the left side.
 
-### Step 2: Installation
+### Step 2: Launch the Tool
 
- **Initial Setup**: Upon running the installation command, **DarkwebHoster** will guide you through any necessary configurations for your `.onion` site, including setting up host information and setting up the folder.
+ **Ready to Use**: Upon successful installation, **DarkwebHoster** is ready to run. Simply launch it by typing:
+   ```bash
+   DarkwebHoster
+   ```
+   The script will automatically initialize your `.onion` host configuration.
 
 ### Step 3: Accessing Your `.onion` Site
 
